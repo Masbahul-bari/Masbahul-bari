@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Software developer &nbsp;·&nbsp; learning by building &nbsp;·&nbsp; Android &amp; Kotlin
+  Software developer &nbsp;·&nbsp; learning by building &nbsp;·&nbsp;
 </p>
 
 <p align="center">· · ·</p>
