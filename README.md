@@ -55,7 +55,7 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Masbahul-bari&show_icons=true&hide_border=true&bg_color=00000000&title_color=f0f6fc&text_color=c9d1d9&icon_color=8b949e">
-    <img src="https://github-readme-stats.vercel.app/api?username=Masbahul-bari&show_icons=true&hide_border=true&bg_color=00000000&title_color=1f2328&text_color=57606a&icon_color=57606a" alt="GitHub stats" height="150">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+    <img src="assets/stats-light.svg" alt="GitHub stats: repositories, stars, followers and top languages" width="808">
   </picture>
 </p>
