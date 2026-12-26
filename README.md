@@ -21,55 +21,31 @@
 
 <h3 align="center">projects</h3>
 
-<table align="center">
-  <tr><td colspan="2" align="center"><sub><b>APPS &amp; TOOLS</b></sub></td></tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/VolumeSlider"><b>VolumeSlider</b></a></td>
-    <td>Swipe the screen edge to change volume on Android <sub>· Kotlin</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/audio_player"><b>audio_player</b></a></td>
-    <td>Realtime collaborative playlist over WebSockets <sub>· TypeScript</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/Face-Recognition-Attendance-System"><b>Face Recognition Attendance</b></a></td>
-    <td>Attendance tracking with face recognition <sub>· Python, OpenCV</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/URL-Shortner"><b>URL Shortener</b></a></td>
-    <td>Desktop app that shortens long links <sub>· Python, Tkinter</sub></td>
-  </tr>
-  <tr><td colspan="2" align="center"><sub><b>MACHINE LEARNING</b></sub></td></tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/QML"><b>QML</b></a></td>
-    <td>Heart disease prediction with classical and quantum ML <sub>· Python</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/Heart-Disease-Prediction"><b>Heart Disease Prediction</b></a></td>
-    <td>Analysis and models on the Cleveland dataset <sub>· Jupyter</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/Kidney-Disease"><b>Kidney Disease</b></a></td>
-    <td>Kidney disease prediction <sub>· Jupyter</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/Deep-Learning"><b>Deep Learning</b></a></td>
-    <td>ANN and CNN experiments and notes <sub>· Jupyter</sub></td>
-  </tr>
-  <tr><td colspan="2" align="center"><sub><b>MORE</b></sub></td></tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/UiPath"><b>UiPath</b></a></td>
-    <td>RPA workflows: UI, Excel and data automation <sub>· UiPath</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/Qiskit"><b>Qiskit</b></a></td>
-    <td>Quantum computing practice <sub>· Jupyter</sub></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/Masbahul-bari/codeforces_problems"><b>Codeforces</b></a></td>
-    <td>Solutions to the A2OJ ladder problems <sub>· C++</sub></td>
-  </tr>
-</table>
+<p align="center"><sub><b>APPS & TOOLS</b></sub></p>
+
+<p align="center">
+  <a href="https://github.com/Masbahul-bari/VolumeSlider"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/VolumeSlider-dark.svg"><img src="assets/cards/VolumeSlider-light.svg" alt="VolumeSlider" width="400"></picture></a>
+  <a href="https://github.com/Masbahul-bari/audio_player"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/audio_player-dark.svg"><img src="assets/cards/audio_player-light.svg" alt="Audio Player" width="400"></picture></a>
+  <a href="https://github.com/Masbahul-bari/Face-Recognition-Attendance-System"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Face-Recognition-Attendance-System-dark.svg"><img src="assets/cards/Face-Recognition-Attendance-System-light.svg" alt="Face Attendance" width="400"></picture></a>
+  <a href="https://github.com/Masbahul-bari/URL-Shortner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/URL-Shortner-dark.svg"><img src="assets/cards/URL-Shortner-light.svg" alt="URL Shortener" width="400"></picture></a>
+</p>
+
+<p align="center"><sub><b>MACHINE LEARNING</b></sub></p>
+
+<p align="center">
+  <a href="https://github.com/Masbahul-bari/QML"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/QML-dark.svg"><img src="assets/cards/QML-light.svg" alt="QML" width="400"></picture></a>
+  <a href="https://github.com/Masbahul-bari/Heart-Disease-Prediction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Heart-Disease-Prediction-dark.svg"><img src="assets/cards/Heart-Disease-Prediction-light.svg" alt="Heart Disease" width="400"></picture></a>
+  <a href="https://github.com/Masbahul-bari/Kidney-Disease"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Kidney-Disease-dark.svg"><img src="assets/cards/Kidney-Disease-light.svg" alt="Kidney Disease" width="400"></picture></a>
+  <a href="https://github.com/Masbahul-bari/Deep-Learning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Deep-Learning-dark.svg"><img src="assets/cards/Deep-Learning-light.svg" alt="Deep Learning" width="400"></picture></a>
+</p>
+
+<p align="center"><sub><b>MORE</b></sub></p>
+
+<p align="center">
+  <a href="https://github.com/Masbahul-bari/UiPath"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/UiPath-dark.svg"><img src="assets/cards/UiPath-light.svg" alt="UiPath" width="400"></picture></a>
+  <a href="https://github.com/Masbahul-bari/Qiskit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Qiskit-dark.svg"><img src="assets/cards/Qiskit-light.svg" alt="Qiskit" width="400"></picture></a>
+  <a href="https://github.com/Masbahul-bari/codeforces_problems"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/codeforces_problems-dark.svg"><img src="assets/cards/codeforces_problems-light.svg" alt="Codeforces" width="400"></picture></a>
+</p>
 
 <p align="center"><sub><a href="https://github.com/Masbahul-bari?tab=repositories">all repositories →</a></sub></p>
 
