@@ -14,17 +14,64 @@
 <h3 align="center">stack</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,python,git,github&perline=8" alt="Kotlin, Android Studio, Python, Git, GitHub">
+  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,py,ts,cpp,cs,html,css,php,opencv,selenium,linux,git,github&perline=7" alt="Kotlin, Android Studio, Python, TypeScript, C++, C#, HTML, CSS, PHP, OpenCV, Selenium, Linux, Git, GitHub">
 </p>
 
 <p align="center">· · ·</p>
 
 <h3 align="center">projects</h3>
 
-<p align="center">
-  <a href="https://github.com/Masbahul-bari/VolumeSlider"><b>VolumeSlider</b></a><br>
-  <sub>Swipe the screen edge to change volume on Android. Kotlin, no third-party libraries.</sub>
-</p>
+<table align="center">
+  <tr><td colspan="2" align="center"><sub><b>APPS &amp; TOOLS</b></sub></td></tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/VolumeSlider"><b>VolumeSlider</b></a></td>
+    <td>Swipe the screen edge to change volume on Android <sub>· Kotlin</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/audio_player"><b>audio_player</b></a></td>
+    <td>Realtime collaborative playlist over WebSockets <sub>· TypeScript</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/Face-Recognition-Attendance-System"><b>Face Recognition Attendance</b></a></td>
+    <td>Attendance tracking with face recognition <sub>· Python, OpenCV</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/URL-Shortner"><b>URL Shortener</b></a></td>
+    <td>Desktop app that shortens long links <sub>· Python, Tkinter</sub></td>
+  </tr>
+  <tr><td colspan="2" align="center"><sub><b>MACHINE LEARNING</b></sub></td></tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/QML"><b>QML</b></a></td>
+    <td>Heart disease prediction with classical and quantum ML <sub>· Python</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/Heart-Disease-Prediction"><b>Heart Disease Prediction</b></a></td>
+    <td>Analysis and models on the Cleveland dataset <sub>· Jupyter</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/Kidney-Disease"><b>Kidney Disease</b></a></td>
+    <td>Kidney disease prediction <sub>· Jupyter</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/Deep-Learning"><b>Deep Learning</b></a></td>
+    <td>ANN and CNN experiments and notes <sub>· Jupyter</sub></td>
+  </tr>
+  <tr><td colspan="2" align="center"><sub><b>MORE</b></sub></td></tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/UiPath"><b>UiPath</b></a></td>
+    <td>RPA workflows: UI, Excel and data automation <sub>· UiPath</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/Qiskit"><b>Qiskit</b></a></td>
+    <td>Quantum computing practice <sub>· Jupyter</sub></td>
+  </tr>
+  <tr>
+    <td><a href="https://github.com/Masbahul-bari/codeforces_problems"><b>Codeforces</b></a></td>
+    <td>Solutions to the A2OJ ladder problems <sub>· C++</sub></td>
+  </tr>
+</table>
+
+<p align="center"><sub><a href="https://github.com/Masbahul-bari?tab=repositories">all repositories →</a></sub></p>
 
 <p align="center">· · ·</p>
 
